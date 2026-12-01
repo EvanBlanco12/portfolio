@@ -30,5 +30,5 @@ My next goal is to get consistent readings from both sensors, combine them into 
 
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
+Check in 2
 we ended up remvoing the temparture sensor and got the light sensor to not read max and change some wiring around so we met the goal for this check in. There are still some bugs to figour out becauyse the light sensor is very sensitive and is picking up light from the arduino itsself and we have to change the delay and responce time aswell as the minimum light reading to close the window and the max reading to open the window. 
