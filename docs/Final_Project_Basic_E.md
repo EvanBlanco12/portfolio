@@ -55,7 +55,7 @@ We ended up removing the temperature sensor and fixing the light sensor so it no
 
 
 ## Video:
-
+https://drive.google.com/file/d/1pBYteXUNDjA_dF8FnblyexFx6fU1Xy4_/view?usp=drive_link
 
 
 
