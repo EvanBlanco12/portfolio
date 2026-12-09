@@ -42,7 +42,12 @@ We ended up removing the temperature sensor and fixing the light sensor so it no
 ##  Final Project
 
 ## Circuit Diagram:
+<img width="526" height="524" alt="image" src="https://github.com/user-attachments/assets/453a15df-5bdb-4c8c-8915-ac0cfec76afa" />
 
+
+<img width="485" height="703" alt="image" src="https://github.com/user-attachments/assets/b06baa7e-f90d-44dc-b735-9c2c9cf6061e" />
+
+<img width="493" height="628" alt="image" src="https://github.com/user-attachments/assets/1720dbb3-f51d-4c2a-b67e-227015e6f6b9" />
 
 
 ## Code we used:
