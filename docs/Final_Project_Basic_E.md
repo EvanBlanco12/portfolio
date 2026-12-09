@@ -1,4 +1,6 @@
 # Automatic Window Opener – Project Progress and Research
+Evan Blanco, Grady Stallings
+
 
 ## 1. Project Progress
 
@@ -38,8 +40,19 @@ We ended up removing the temperature sensor and fixing the light sensor so it no
 
 
 ##  Final Project
-Circuit Diagram:
+
+## Circuit Diagram:
 
 
 
-Video:
+## Code we used:
+<img width="276" height="784" alt="image" src="https://github.com/user-attachments/assets/1f044568-a3fe-476b-9b89-f5008472c96c" />
+
+
+## Video:
+
+
+
+
+## Conclusion:
+In conclusion, our automatic window opener project successfully demonstrated how an Arduino and a light sensor can automate a window. We made changes throughout the project by removing the temperature sensor and fixing the light sensor. Although we still had some issues with sensor sensitivity and timing we were able to meet our main goals. This project taught us the importance of testing and troubleshooting. If we continued working on it we would focus on improving the sensor accuracy and making the window open and close more smoothly.
