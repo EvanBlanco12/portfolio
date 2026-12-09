@@ -35,3 +35,11 @@ My next goal is to get consistent readings from both sensors, combine them into 
 
 
 We ended up removing the temperature sensor and fixing the light sensor so it no longer reads the maximum value. We also changed some wiring, which allowed us to meet our goal for this check-in. However, there are still some bugs we need to work out. The light sensor is very sensitive and is picking up light from the Arduino itself. We also need to adjust the delay and response time, along with the minimum light reading needed to close the window and the maximum light reading needed to open it.
+
+
+##  Final Project
+Circuit Diagram:
+
+
+
+Video:
